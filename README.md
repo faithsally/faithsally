@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Faith Sally 👋
 
-<!--
-**faithsally/faithsally** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Student | Cybersecurity Enthusiast | Aspiring SOC Analyst
 
-Here are some ideas to get you started:
+I'm a Computer Security and Forensics student passionate about cybersecurity, network security and digital investigations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently building my practical skills through hands-on labs, cybersecurity challenges and personal projects.
+
+### 🔐 What I'm Learning
+- Network Security
+- Linux Administration
+- Digital Forensics
+- Vulnerability Assessment
+- Security Monitoring
+
+### 🛠️ Tools & Technologies
+- **Operating Systems:** Kali Linux, Linux
+- **Networking:** Nmap, Wireshark, Cisco Packet Tracer
+- **Digital Forensics:** Autopsy, FTK Imager
+- **Programming:** Python
+- **Platforms:** Hack The Box, TryHackMe
+- **Version Control:** Git & GitHub
+
+### 🚀 Current Activities
+- Practising hands-on cybersecurity challenges on Hack The Box.
+- Exploring digital forensics and network analysis.
+- Building and documenting cybersecurity projects.
+- Improving my Linux and Python skills.
+
+### 🏆 Learning Journey
+- Completed: Hack The Box – Meow
+- Completed: TryHackMe – Introduction to OT/ICS
+- Completed: TryHackMe – Breaking Crypto the Simple Way
+
+### 📂 Featured Repository
+- [HTB Writeups](https://github.com/faithsally/HTB---Writeups) – Documenting my Hack The Box learning journey.
+
+### 📫 How to Reach Me
+- GitHub: [@faithsally](https://github.com/faithsally)
+
+---
+
+*Always learning, building and exploring cybersecurity.*
