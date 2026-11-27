@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="Faith Sally Cybersecurity Banner.png"
+       width="100%"
+       alt="Faith Sally Cybersecurity Banner">
+</p>
+
+
 # Hi, I'm Faith Sally 👋
 
 ### IT Student | Cybersecurity Enthusiast | Aspiring SOC Analyst
